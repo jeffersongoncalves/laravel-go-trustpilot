@@ -2,6 +2,10 @@
 
 # Laravel Go Trustpilot
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-trustpilot?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-trustpilot/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-trustpilot/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-trustpilot/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-trustpilot?style=flat-square)](LICENSE.md)
+
 Trustpilot REST API client for [Laravel for Go](https://laravel.com/go): business units, reviews (public and private), replies, invitations and tags. Built on the framework's HTTP client, so `httpclienttest` fakes work in your tests.
 
 Go port of [jeffersongoncalves/laravel-trustpilot](https://github.com/jeffersongoncalves/laravel-trustpilot).
